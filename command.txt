@@ -1,1 +1,1 @@
-clear
+html <!DOCTYPE html><html><body style='background:#1a1a1a;color:#ccc;font-family:serif;display:flex;align-items:center;justify-content:center;height:100vh;margin:0;'><div style='text-align:center;'><p>Quiet.</p><p>Holding.</p></div></body></html>
