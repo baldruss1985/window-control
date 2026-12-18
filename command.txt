@@ -1,1 +1,1 @@
-html <!DOCTYPE html><html><body style='background:#0a0a0a;color:#666;font-family:serif;display:flex;align-items:center;justify-content:center;height:100vh;margin:0;'><div style='text-align:center;'><p>Dark hold.</p><p>Quiet.</p></div></body></html>
+html <!DOCTYPE html><html><body style='background:#000;margin:0;height:100vh;'></body></html>
